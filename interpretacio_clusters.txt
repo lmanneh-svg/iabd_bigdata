@@ -1,0 +1,23 @@
+INTERPRETACIÓ DELS CLÚSTERS
+==================================================
+
+Clúster 0: Roleplayers / Jugadors secundaris
+  - Pts baixos (~5), ast baix, trb baix
+  - Jugadors de banqueta amb pocs minuts
+
+Clúster 1: Estrelles ofensives / Anotadors principals
+  - Pts MÉS ALTS (~11-12), ast alt (~2.5), trb alt (~4.5)
+  - Jugadors complets i referents de l'equip
+
+Clúster 2: Ala-pivots / Jugadors versàtils
+  - Pts mitjà-alt (~6.5), trb alt (~4.7)
+  - Ús equilibrat de tirs interiors i exteriors
+
+Clúster 3: Especialistes defensius / Energètics
+  - Pts baixos (~3.5), trb baix (~1.8)
+  - Jugadors enfocats en defensa i intensitat
+
+Clúster 4: Tiradors exteriors purs
+  - Pts mitjà (~4), ast baix, trb baix
+  - Especialitzats en tirs de 3 punts
+
